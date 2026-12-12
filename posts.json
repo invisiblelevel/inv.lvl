@@ -3724,5 +3724,24 @@
       "#unity",
       "#godot"
     ]
+  },
+  {
+    "id": 601,
+    "photo_id": 600,
+    "photo": "600_preview.webp",
+    "text": "Concrete PBR Texture Pack №6 (8K Resolution, tileable)",
+    "archive_link": "https://t.me/invlvl/601",
+    "archive_id": 601,
+    "hashtags": [
+      "#concrete",
+      "#texture",
+      "#PBR",
+      "#бетон",
+      "#8ktextures",
+      "#unrealengine",
+      "#unity",
+      "#blender",
+      "#gamedev"
+    ]
   }
 ]
